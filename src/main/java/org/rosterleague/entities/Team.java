@@ -34,9 +34,11 @@ public class Team implements Serializable {
     private String city;
     private Collection<Player> players;
     private League league;
+    private Integer points;
     
     /** Creates a new instance of Team */
     public Team() {
+        new Team("A", "Echipa A", "Cluj");
     }
     
     public Team(String id, String name, String city) {
@@ -101,4 +103,17 @@ public class Team implements Serializable {
     public void dropPlayer(Player player) {
         this.getPlayers().remove(player);
     }
-}
+
+    public void setPoints(Integer points) {
+        this.points = points;
+    }
+
+    public Integer getPoints() {
+        return points;
+    }
+
+    public void addPoints(Integer points) {
+        this.points += points;
+    }
+
+    }

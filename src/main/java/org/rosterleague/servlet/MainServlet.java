@@ -10,6 +10,9 @@ import org.rosterleague.common.LeagueDetails;
 import org.rosterleague.common.PlayerDetails;
 import org.rosterleague.common.Request;
 import org.rosterleague.common.TeamDetails;
+import org.rosterleague.entities.League;
+import org.rosterleague.entities.Player;
+import org.rosterleague.entities.Team;
 
 @WebServlet(name = "mainServlet", value = "/")
 public class MainServlet extends HttpServlet {
@@ -316,4 +319,5 @@ public class MainServlet extends HttpServlet {
         }
         printer.println();
     }
+
 }

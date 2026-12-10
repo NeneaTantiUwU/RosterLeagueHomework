@@ -64,4 +64,7 @@ public interface Request {
     void removeTeam(String teamId);
 
     void clearAllEntities();
+
+    void playGame(String homeTeamId, String awayTeamId, int homeGoals, int awayGoals);
+
 }

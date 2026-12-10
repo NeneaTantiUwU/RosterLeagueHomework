@@ -33,6 +33,7 @@ public class Player implements Serializable {
         
     /** Creates a new instance of Player */
     public Player() {
+    new Player( "A", "Nicolae Stanciu" , "mijlocas", 25.000);
     }
     
     public Player(String id, String name, String position, double salary) {
