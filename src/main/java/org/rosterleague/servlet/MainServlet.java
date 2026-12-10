@@ -40,6 +40,9 @@ public class MainServlet extends HttpServlet {
             ejbRequest.createLeague(new LeagueDetails("L2", "Valley", "Basketball"));
             ejbRequest.createLeague(new LeagueDetails("L3", "Foothills", "Soccer"));
             ejbRequest.createLeague(new LeagueDetails("L4", "Alpine", "Snowboarding"));
+            ejbRequest.createLeague(new LeagueDetails("L5", "Champions League", "Football"));
+            ejbRequest.createLeague(new LeagueDetails("L6", "UEFA SUper Cup", "Football"));
+            ejbRequest.createLeague(new LeagueDetails("L7", "FIFA International Cup", "Football"));
 
             // Teams
             ejbRequest.createTeamInLeague(new TeamDetails("T1", "Honey Bees", "Visalia"), "L1");
@@ -55,6 +58,12 @@ public class MainServlet extends HttpServlet {
 
             ejbRequest.createTeamInLeague(new TeamDetails("T9", "Penguins", "Incline Village"), "L4");
             ejbRequest.createTeamInLeague(new TeamDetails("T10", "Land Otters", "Tahoe City"), "L4");
+
+            ejbRequest.createTeamInLeague(new TeamDetails("T11", "Real Madrid", "Spania"), "L5");
+            ejbRequest.createTeamInLeague(new TeamDetails("T12", "Barcelona", "Spania"), "L5");
+            ejbRequest.createTeamInLeague(new TeamDetails("T13", "Manchester United", "Anglia"), "L5");
+            ejbRequest.createTeamInLeague(new TeamDetails("T14", "Bayern München", "Germania"), "L5");
+            ejbRequest.createTeamInLeague(new TeamDetails("T15", "Juventus", "Italia"), "L5");
 
             // Players, Team T1
             ejbRequest.createPlayer("P1", "Phil Jones", "goalkeeper", 100.00);
@@ -152,6 +161,90 @@ public class MainServlet extends HttpServlet {
 
             ejbRequest.createPlayer("P34", "Zoria Lepsius", "downhill", 431.00);
             ejbRequest.addPlayer("P34", "T10");
+
+            //Players Team T11
+            ejbRequest.createPlayer("P35", "Courtois", "goalkeeper", 1500.00);
+            ejbRequest.addPlayer("P35", "T11");
+
+            ejbRequest.createPlayer("P36", "Bellingham", "midfielder", 2000.00);
+            ejbRequest.addPlayer("P36", "T11");
+
+            ejbRequest.createPlayer("P37", "Valverde", "midfielder", 2500.00);
+            ejbRequest.addPlayer("P37", "T11");
+
+            ejbRequest.createPlayer("P38", "Vinícius Jr.", "forward", 3500.00);
+            ejbRequest.addPlayer("P38", "T11");
+
+            ejbRequest.createPlayer("P39", "Mbappé", "forward", 7000.00);
+            ejbRequest.addPlayer("P39", "T11");
+
+            //Player Team T12
+
+            ejbRequest.createPlayer("P40", "Joan García", "goalkeeper", 1539.00);
+            ejbRequest.addPlayer("P40", "T12");
+
+            ejbRequest.createPlayer("P41", "Pau Cubarsí", "defender", 2150.00);
+            ejbRequest.addPlayer("P41", "T12");
+
+            ejbRequest.createPlayer("P42", "Pedri", "midfielder", 4505.00);
+            ejbRequest.addPlayer("P42", "T12");
+
+            ejbRequest.createPlayer("P43", "Lamine Yamal", "forward", 3300.00);
+            ejbRequest.addPlayer("P43", "T12");
+
+            ejbRequest.createPlayer("P44", "Raphinha", "forward", 5900.00);
+            ejbRequest.addPlayer("P44", "T12");
+
+            //Players Team T13
+
+            ejbRequest.createPlayer("P45", "Amad Diallo", "forward", 2050.00);
+            ejbRequest.addPlayer("P45", "T13");
+
+            ejbRequest.createPlayer("P46", "Diogo Dalot", "defender", 2155.00);
+            ejbRequest.addPlayer("P46", "T13");
+
+            ejbRequest.createPlayer("P47", "Bruno Fernandes", "midfielder", 4595.00);
+            ejbRequest.addPlayer("P47", "T13");
+
+            ejbRequest.createPlayer("P48", "Bryan Mbeumo", "forward", 9300.00);
+            ejbRequest.addPlayer("P48", "T13");
+
+            ejbRequest.createPlayer("P49", "Benjamin Šeško", "forward", 5978.00);
+            ejbRequest.addPlayer("P49", "T13");
+
+            //Players Team T14
+
+            ejbRequest.createPlayer("P50", "Manuel Neuer", "goalkeeper", 5750.00);
+            ejbRequest.addPlayer("P50", "T14");
+
+            ejbRequest.createPlayer("P51", "Joshua Kimmich", "midfielder", 8155.00);
+            ejbRequest.addPlayer("P51", "T14");
+
+            ejbRequest.createPlayer("P52", "Jamal Musiala", "midfielder", 3205.00);
+            ejbRequest.addPlayer("P52", "T14");
+
+            ejbRequest.createPlayer("P53", "Michael Olise", "forward", 9110.00);
+            ejbRequest.addPlayer("P53", "T14");
+
+            ejbRequest.createPlayer("P54", "Harry Kane", "forward", 6000.00);
+            ejbRequest.addPlayer("P54", "T14");
+
+            //Players Team 15
+
+            ejbRequest.createPlayer("P55", "Guglielmo Vicario", "goalkeeper", 5721.00);
+            ejbRequest.addPlayer("P55", "T15");
+
+            ejbRequest.createPlayer("P56", "Teun Koopmeiners", "midfielder", 8128.00);
+            ejbRequest.addPlayer("P56", "T15");
+
+            ejbRequest.createPlayer("P57", "Kenan Yıldız", "midfielder", 3131.00);
+            ejbRequest.addPlayer("P57", "T15");
+
+            ejbRequest.createPlayer("P58", "Randal Kolo Muani", "forward", 9112.00);
+            ejbRequest.addPlayer("P58", "T15");
+
+            ejbRequest.createPlayer("P59", "Nick Woltemade", "forward", 6221.00);
+            ejbRequest.addPlayer("P59", "T15");
 
             // Players, no team
             ejbRequest.createPlayer("P26", "Hobie Jackson", "pitcher", 582.00);
