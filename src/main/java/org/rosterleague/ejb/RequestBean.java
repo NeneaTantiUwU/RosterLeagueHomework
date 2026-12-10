@@ -517,6 +517,40 @@ public class RequestBean implements Request, Serializable {
         em.createQuery("DELETE FROM League").executeUpdate();
     }
 
+    private static final Integer points_win = 3;
+    private static final Integer points_loss = 0;
+    private static final Integer points_draw = 1;
+    @Override
+    public void playGame(String homeTeamId, String awayTeamId, int homeGoals, int awayGoals) {
+         try{
+             Team homeTeam = em.find(Team.class, homeTeamId);
+             Team awayTeam = em.find(Team.class, awayTeamId);
+
+             if (homeTeam == null || awayTeam == null) {
+                 throw new IllegalArgumentException("Unknown team: " + homeTeamId + " / " + awayTeamId);
+             }
+             if (homeTeam.getId().equals(awayTeam.getId())) {
+                 throw new IllegalArgumentException("A team cannot play against itself");
+             }
+
+             if (homeGoals > awayGoals) {
+                 homeTeam.addPoints(points_win);
+                 awayTeam.addPoints(points_loss);
+             }
+             else if (awayGoals > homeGoals) {
+                 awayTeam.addPoints(points_win);
+                 homeTeam.addPoints(points_loss);
+             }
+             else {
+                 awayTeam.addPoints(points_draw);
+                 homeTeam.addPoints(points_draw);
+             }
+         }
+         catch (Exception ex) {
+             throw new EJBException(ex);
+         }
+    }
+
     private List<PlayerDetails> copyPlayersToDetails(List<Player> players) {
         List<PlayerDetails> detailsList = new ArrayList<>();
         for (Player player : players) {
